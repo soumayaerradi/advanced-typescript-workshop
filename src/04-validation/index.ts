@@ -44,15 +44,14 @@ type InferredUserDomain = z.infer<typeof UserDomainSchema>;
 
 // --- 3. MAPPING FUNCTION (NO LONGER NEEDED) ---
 // The .transform() in the schema has replaced this manual function.
-/*
-function mapUserDtoToDomain(dto: UserDTO): UserDomain {
-    return {
-        id: toUserID(dto.id),
-        name: dto.name,
-        isVerified: dto.verified,
-    };
-}
-*/
+
+// function mapUserDtoToDomain(dto: UserDTO): UserDomain {
+//     return {
+//         id: toUserID(dto.id),
+//         name: dto.name,
+//         isVerified: dto.verified,
+//     };
+// }
 
 // --- RUNTIME DEMO: Validation and Mapping ---
 

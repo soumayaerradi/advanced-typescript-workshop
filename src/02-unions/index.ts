@@ -1,4 +1,4 @@
-console.log("--- 02-UNIONS: Discriminated Unions and Exhaustiveness ---");
+console.log('--- 02-UNIONS: Discriminated Unions and Exhaustiveness ---');
 
 // --- UTILITY TYPES ---
 
@@ -19,7 +19,7 @@ type CreateOrderState =
   | { kind: 'idle' }
   | { kind: 'creating'; attemptCount: number }
   | { kind: 'success'; orderId: string }
-  | { kind: 'error'; message: string };
+  | { kind: 'error'; message: string }
 
 
 // --- STATE HANDLER ---
@@ -31,7 +31,7 @@ function handleOrderState(state: CreateOrderState) {
 
   switch (state.kind) {
     case 'idle':
-      console.log("Waiting for user input.");
+      console.log('Waiting for user input.');
       break;
 
     case 'creating':
@@ -65,10 +65,10 @@ handleOrderState(initialState);
 const loadingState: CreateOrderState = { kind: 'creating', attemptCount: 1 };
 handleOrderState(loadingState);
 
-const errorState: CreateOrderState = { kind: 'error', message: "Validation failed on the server." };
+const errorState: CreateOrderState = { kind: 'error', message: 'Validation failed on the server.' };
 handleOrderState(errorState);
 
-const successState: CreateOrderState = { kind: 'success', orderId: "ID-8798-ABC" };
+const successState: CreateOrderState = { kind: 'success', orderId: 'ID-8798-ABC' };
 handleOrderState(successState);
 
 // ** Interactive Moment Example **

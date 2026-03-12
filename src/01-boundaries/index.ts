@@ -16,7 +16,7 @@ const err = <E>(error: E): Result<any, E> => ({ kind: 'err', error });
 // --- 1. Type Guard: Safely checking unknown data ---
 
 /** Type Guard: Checks if data conforms to User structure after fetch. */
-function isUser(data: unknown): data is User {
+function isUser(data: unknown): data is User { // type predicate: narrows 'data' to 'User' if true
   if (typeof data !== 'object' || data === null) return false;
 
   // Crucially checks the shape of the data, not just its presence.

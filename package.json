@@ -4,8 +4,6 @@
   "type": "commonjs",
   "description": "Workshop starter repository for advanced TypeScript patterns.",
   "scripts": {
-    "start": "ts-node src/00-start/index.ts",
-    "test": "vitest",
     "run:00": "ts-node src/00-start/index.ts",
     "run:01": "ts-node src/01-boundaries/index.ts",
     "run:02": "ts-node src/02-unions/index.ts",
